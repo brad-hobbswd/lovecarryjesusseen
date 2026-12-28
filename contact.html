@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Bradley Hobbs about What Love Was Carrying: Because Jesus Saw Everything.">
+<title>Contact | What Love Was Carrying | Bradley Hobbs</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.contact-page{max-width:1000px;margin:0 auto;padding:55px 25px 75px}
+.contact-intro{background:var(--warm-white);border:1px solid var(--border-light);border-top:5px solid var(--gold);border-radius:12px;padding:clamp(30px,6vw,60px);box-shadow:0 8px 30px var(--shadow);text-align:center;margin-bottom:30px}
+.contact-kicker{color:var(--gold);font:700 .75rem/1.5 Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin-bottom:15px}
+.contact-intro h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.2;margin-bottom:20px}
+.contact-intro p{max-width:760px;margin:0 auto;color:var(--text-medium)}
+.contact-card{max-width:760px;margin:auto;background:#fff;border:1px solid var(--border-light);border-radius:12px;padding:clamp(28px,5vw,48px);text-align:center;box-shadow:0 8px 30px var(--shadow)}
+.contact-card h2{margin-bottom:18px}
+.contact-card p{margin:0 auto 18px;color:var(--text-medium)}
+.contact-email{display:inline-block;padding:13px 24px;background:var(--primary-navy);color:#fff;border-radius:8px;font-weight:600;overflow-wrap:anywhere}
+.contact-email:hover{background:var(--gold);color:#fff}
+.contact-note{font-size:.92rem;color:var(--text-medium);margin-top:18px!important}
+.contact-signature{margin:30px auto 0;text-align:center;color:var(--primary-navy);font-size:1.05rem}
+@media(max-width:520px){.contact-page{padding:30px 15px 50px}.contact-intro,.contact-card{padding:26px 20px}}
+</style>
+</head>
+<body>
+<main class="contact-page">
+<section class="contact-intro">
+<div class="contact-kicker">What Love Was Carrying · Reader Correspondence</div>
+<h1>Contact Bradley Hobbs</h1>
+<p>Thank you for spending time with <em>What Love Was Carrying: Because Jesus Saw Everything</em>. Stories of faith, burdens, healing, and the sustaining love of Jesus can open meaningful conversations. Reader reflections, questions, and messages about the book are welcome.</p>
+</section>
+<section class="contact-card" aria-labelledby="contact-heading">
+<h2 id="contact-heading">Send a Message</h2>
+<p>For questions, reader correspondence, or messages about this book, please write to Bradley using the author email below.</p>
+<a class="contact-email" href="mailto:authors.page@icloud.com?subject=What%20Love%20Was%20Carrying">authors.page@icloud.com</a>
+<p class="contact-note">Please include “What Love Was Carrying” in your subject line so your message can be recognized easily.</p>
+</section>
+<p class="contact-signature">Bradley Hobbs · Author</p>
+</main>
+<div id="footer-placeholder"></div>
+<script>fetch("footer.html").then(response=>{if(!response.ok)throw new Error("Footer unavailable");return response.text()}).then(data=>{document.getElementById("footer-placeholder").innerHTML=data}).catch(()=>{});</script>
+</body>
+</html>
